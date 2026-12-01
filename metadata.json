@@ -1,0 +1,6 @@
+{
+  "name": "Puffy Growth Command",
+  "description": "AI-First Campaign Strategy, Creative Briefs, Performance Learning, and Growth Partnerships workspace for Puffy's Marketing Manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
