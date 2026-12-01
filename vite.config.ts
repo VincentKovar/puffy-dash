@@ -6,6 +6,8 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    // GitHub Pages serves the site from /puffy-dash/, so assets need this prefix.
+    base: '/puffy-dash/',
     plugins: [
       react(),
       tailwindcss(),
