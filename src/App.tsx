@@ -366,7 +366,7 @@ export default function App() {
         <div className="p-4 border-t border-slate-200">
           <div className="flex items-center gap-3">
             <img
-              src="/src/assets/images/avatar_marketing_lead_1796155828858.jpg"
+              src={`${import.meta.env.BASE_URL}src/assets/images/avatar_marketing_lead_1796155828858.jpg`}
               alt="Marketing Manager, AI-First"
               referrerPolicy="no-referrer"
               className="w-9 h-9 rounded-full object-cover border border-slate-200 shrink-0"

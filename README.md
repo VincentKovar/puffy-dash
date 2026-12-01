@@ -9,6 +9,10 @@
 [![Tailwind CSS v4](https://img.shields.io/badge/Tailwind_CSS-v4-0F172A?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![Vite](https://img.shields.io/badge/Vite-8-1D4ED8?style=flat-square&logo=vite&logoColor=white)](https://vite.dev/)
 
+### [▶ Open the live demo](https://vincentkovar.github.io/puffy-dash/)
+
+No install needed. It runs in any browser.
+
 <br />
 
 <img src="src/assets/images/readme_banner_editorial_1796156425237.jpg" alt="Puffy Growth Command editorial workspace overlooking luxury sleep studio" width="100%" />
@@ -84,6 +88,14 @@
 │       └── CareerTrackView.tsx       # Compensation bonus simulator & career milestones
 └── vite.config.ts                    # Vite configuration with Tailwind CSS plugin & asset copy hook
 ```
+
+---
+
+## Live Demo
+
+**https://vincentkovar.github.io/puffy-dash/**
+
+The site redeploys automatically on every push to `main` through GitHub Actions.
 
 ---
 

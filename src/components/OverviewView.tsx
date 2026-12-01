@@ -244,7 +244,7 @@ export const OverviewView: React.FC<OverviewViewProps> = ({
         <section className="lg:col-span-5 bg-white border border-slate-200 rounded-lg overflow-hidden flex flex-col">
           <div className="relative h-56 lg:h-60 bg-slate-100 shrink-0">
             <img
-              src="/src/assets/images/puffy_mattress_hero_1796155830006.jpg"
+              src={`${import.meta.env.BASE_URL}src/assets/images/puffy_mattress_hero_1796155830006.jpg`}
               alt="Puffy cloud-top hybrid mattress in sunlit minimalist bedroom"
               referrerPolicy="no-referrer"
               className="w-full h-full object-cover"
